@@ -1,6 +1,6 @@
 # EuroJackpot Generator
 
-A simple Romanian web application for generating valid EuroJackpot number combinations.
+A simple web application for generating valid EuroJackpot number combinations.
 
 ## Features
 
